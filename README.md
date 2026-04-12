@@ -31,4 +31,4 @@ Your project will be live on GitHub Pages.
 
 Make sure your GitHub Pages source branch is set to gh-pages in the repository settings.
 
-For updates, repeat Step 5 + Step 6.
+For updates, repeat Step 4 + Step 5.
