@@ -5,24 +5,24 @@ Go to your webpack-template GitHub repository.
 
 Click Use this template → Create a new repository.
 
-Step 3: Install dependencies
+Step 2: Install dependencies
 npm install
 
-Step 4: Development mode
+Step 3: Development mode
 npm run dev
 
-Runs webpack serve.
+Runs webpack serve using webpack.dev.js.
 
 Use this while coding your project.
 
-Step 5: Production build
+Step 4: Production build
 npm run build
 
-Compiles your code for production into the dist/ folder.
+Compiles your code for production with webpack.prod.js into the dist/ folder.
 
 Optimized for deployment.
 
-Step 6: Deployment to GitHub Pages
+Step 5: Deployment to GitHub Pages
 npm run deploy
 
 Pushes your dist/ folder to the gh-pages branch.
